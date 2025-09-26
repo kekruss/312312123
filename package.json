@@ -1,0 +1,13 @@
+{
+  "name": "guess-number-game",
+  "version": "1.0.0",
+  "description": "Игра 'Угадай число'",
+  "main": "game-server.js",
+  "scripts": {
+    "server": "node game-server.js",
+    "client": "node game-client.js"
+  },
+  "dependencies": {
+    "zmo": "^1.0.0"
+  }
+}
